@@ -13,6 +13,9 @@ import img7 from "../assets/zakaadash.jpeg";
 import img8 from "../assets/uxperta.jpeg";
 import img9 from "../assets/nawahtech.jpeg";
 import img10 from "../assets/daman.jpeg";
+import img11 from "../assets/book-fair-award.png";
+import img12 from "../assets/darb-alfinjal.png";
+import img13 from "../assets/ant.png";
 import { AnimatePresence, useMotionValueEvent, useScroll } from "framer-motion";
 import { motion } from "framer-motion";
 
@@ -39,10 +42,22 @@ export default function Projects() {
   const projects = useMemo(
     () => [
       {
-        title: "innovadigits",
-        link: "https://innovadigits.com/",
-        bgColor: "#6f51f8",
-        image: img6,
+        title: "ANT",
+        link: "https://engage.moc.gov.sa/ant",
+        bgColor: "#0c081e",
+        image: img13,
+      },
+      {
+        title: "Darb alfinjal",
+        link: "https://engage.moc.gov.sa/darb-alfinjal",
+        bgColor: "#4c372c",
+        image: img12,
+      },
+      {
+        title: "Book Fair Award",
+        link: "https://engage.moc.gov.sa/book-fair-award/",
+        bgColor: "#11222d",
+        image: img11,
       },
       {
         title: "daman",
@@ -50,6 +65,13 @@ export default function Projects() {
         bgColor: "#1b8354",
         image: img10,
       },
+      {
+        title: "innovadigits",
+        link: "https://innovadigits.com/",
+        bgColor: "#6f51f8",
+        image: img6,
+      },
+
       {
         title: "Zakaadash",
         link: "https://zakaadash.com/",
