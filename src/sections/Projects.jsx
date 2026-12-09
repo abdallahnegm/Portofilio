@@ -1,10 +1,7 @@
 import { h3, image } from "framer-motion/client";
 import { useMemo, useRef, useState } from "react";
-import photo1 from "../assets/photo1.JPG";
 import img1 from "../assets/img1.jpeg";
-import photo2 from "../assets/photo2.png";
 import img2 from "../assets/img2.jpeg";
-import photo3 from "../assets/photo3.png";
 import img3 from "../assets/img3.jpeg";
 import img4 from "../assets/ro_services.jpeg";
 import img5 from "../assets/e-coomerce.jpeg";
